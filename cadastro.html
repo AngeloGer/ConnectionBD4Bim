@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Kluxo Semijoias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Kluxo Semijoias</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="listaprodutos.php">Produtos</a>
+            <a>Cadastro de Produtos</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Cadastrar Nova Semijoia</h2>
+        <form action="processo.php" method="POST">
+            <div class="linha-dupla">
+                <label for="icodigo">Código (SKU)
+                    <input type="number" name="codigo" id="icodigo" required placeholder="Ex: 005" min="1">
+                </label>
+
+                <label for="icategoria">Categoria
+                    <select name="categoria" id="icategoria" required>
+                        <option value="" disabled selected>Selecione...</option>
+                        <option value="Brincos">Brincos</option>
+                        <option value="Colares">Colares</option>
+                        <option value="Anéis">Anéis</option>
+                        <option value="Pulseiras">Pulseiras</option>
+                        <option value="Conjuntos">Conjuntos</option>
+                    </select>
+                </label>
+            </div>
+
+            <label for="inome">Nome do produto
+                <input type="text" name="nome" id="inome" required placeholder="Exemplo: Brinco Gota Lisa">
+            </label>
+
+            <div class="linha-dupla">
+                <label for="ipreco">Preço (R$)
+                    <input type="number" name="preco" id="ipreco" required step="0.01" min="0" placeholder="0.00">
+                </label>
+
+                <label for="iestoque">Quantidade em Estoque
+                    <input type="number" name="estoque" id="iestoque" required min="1" placeholder="Ex: 10">
+                </label>
+            </div>
+
+            <label for="iacabamento">Acabamento
+                <select name="acabamento" id="iacabamento" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="Dourado">Dourado (Banho Ouro 18k)</option>
+                    <option value="Prata">Prata (Banho Prata 925)</option>
+                    <option value="Ouro Rosé">Ouro Rosé</option>
+                </select>
+            </label>
+
+            <label for="idescricao">Descrição detalhada
+                <textarea name="descricao" id="idescricao" rows="3" required placeholder="Tamanho, tipo de pedra, fecho..."></textarea>
+            </label>
+
+            <div class="botoes-form">
+                <button type="submit" name="salvarProd">Salvar Produto</button>
+                <button type="reset" class="btn-secundario">Limpar Campos</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>Kluxo Semijoias 2026 - Sistema de Gerenciamento</p>
+    </footer>
+</body>
+</html>
